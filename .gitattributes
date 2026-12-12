@@ -1,0 +1,9 @@
+# Civ6 直接读取这些文本文件，统一用 LF 存盘，避免检出时被转成 CRLF
+* text=auto eol=lf
+
+*.modinfo text eol=lf
+*.sql     text eol=lf
+*.xml     text eol=lf
+*.lua     text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf

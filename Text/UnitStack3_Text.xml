@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+<LocalizedText>
+	<Replace Tag="LOC_US3_LIMIT" Language="zh_Hans_CN"><Text>单位堆叠上限</Text></Replace>
+	<Replace Tag="LOC_US3_LIMIT" Language="en_US"><Text>Unit stacking limit</Text></Replace>
+	<Replace Tag="LOC_US3_LIMIT_TIP" Language="zh_Hans_CN"><Text>数字预设覆盖配置文件中的上限。原版为 1，模组配置文件初始值为 3。</Text></Replace>
+	<Replace Tag="LOC_US3_LIMIT_TIP" Language="en_US"><Text>A preset overrides the file limit. The base game uses 1 and the mod file defaults to 3.</Text></Replace>
+	<Replace Tag="LOC_US3_FILE" Language="zh_Hans_CN"><Text>沿用配置文件</Text></Replace>
+	<Replace Tag="LOC_US3_FILE" Language="en_US"><Text>Use config file</Text></Replace>
+	<Replace Tag="LOC_US3_ALLSTACK" Language="zh_Hans_CN"><Text>强制启用全单位堆叠标记</Text></Replace>
+	<Replace Tag="LOC_US3_ALLSTACK" Language="en_US"><Text>Force all stacking flags</Text></Replace>
+	<Replace Tag="LOC_US3_ALLSTACK_TIP" Language="zh_Hans_CN"><Text>为所有单位类型设置 Stackable 标记。可能影响单位放置，建议默认关闭。关闭时保留已有标记。</Text></Replace>
+	<Replace Tag="LOC_US3_ALLSTACK_TIP" Language="en_US"><Text>Sets Stackable for all unit types. This may affect placement. Leave unchecked to preserve existing flags.</Text></Replace>
+	<Replace Tag="LOC_US3_TITLE" Language="zh_Hans_CN"><Text>本局单位堆叠</Text></Replace>
+	<Replace Tag="LOC_US3_TITLE" Language="en_US"><Text>Unit Stacking</Text></Replace>
+	<Replace Tag="LOC_US3_OPEN" Language="zh_Hans_CN"><Text>查看本局单位堆叠</Text></Replace>
+	<Replace Tag="LOC_US3_OPEN" Language="en_US"><Text>View unit stacking</Text></Replace>
+	<Replace Tag="LOC_US3_DB_LIMIT" Language="zh_Hans_CN"><Text>数据库堆叠上限</Text></Replace>
+	<Replace Tag="LOC_US3_DB_LIMIT" Language="en_US"><Text>Database stacking limit</Text></Replace>
+	<Replace Tag="LOC_US3_PRESET" Language="zh_Hans_CN"><Text>开局上限预设</Text></Replace>
+	<Replace Tag="LOC_US3_PRESET" Language="en_US"><Text>Setup preset</Text></Replace>
+	<Replace Tag="LOC_US3_COUNT" Language="zh_Hans_CN"><Text>带堆叠标记的单位类型 / 总数</Text></Replace>
+	<Replace Tag="LOC_US3_COUNT" Language="en_US"><Text>Flagged unit types / total</Text></Replace>
+	<Replace Tag="LOC_US3_UNKNOWN" Language="zh_Hans_CN"><Text>未读取到</Text></Replace>
+	<Replace Tag="LOC_US3_UNKNOWN" Language="en_US"><Text>Unavailable</Text></Replace>
+	<Replace Tag="LOC_US3_NEXT_GAME" Language="zh_Hans_CN"><Text>如需更改规则，请在创建新游戏时打开「高级设置」。</Text></Replace>
+	<Replace Tag="LOC_US3_NEXT_GAME" Language="en_US"><Text>Change these rules in Advanced Setup when creating a new game.</Text></Replace>
+	<Replace Tag="LOC_US3_MISMATCH" Language="zh_Hans_CN"><Text>数据库值与开局选项不一致，请检查模组加载日志和规则冲突。</Text></Replace>
+	<Replace Tag="LOC_US3_MISMATCH" Language="en_US"><Text>Setup and database values differ. Check the mod log for conflicting rules.</Text></Replace>
+	<Replace Tag="LOC_US3_INCOMPLETE" Language="zh_Hans_CN"><Text>未能读取完整的游戏数据，请检查 Lua.log 和 Database.log。</Text></Replace>
+	<Replace Tag="LOC_US3_INCOMPLETE" Language="en_US"><Text>Some data is unavailable. Check Lua.log and Database.log.</Text></Replace>
+	<Replace Tag="LOC_US3_CLOSE" Language="zh_Hans_CN"><Text>关闭</Text></Replace>
+	<Replace Tag="LOC_US3_CLOSE" Language="en_US"><Text>Close</Text></Replace>
+</LocalizedText>
+</GameData>

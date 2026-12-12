@@ -1,0 +1,34 @@
+# 打包产物（mod 分发包，不入库）
+*.zip
+*.7z
+*.rar
+
+# 游戏 / 引擎运行时产物
+*.log
+Lua.log
+*.dmp
+*.tmp
+*.bak
+*.orig
+*.rej
+Cache/
+ModUserData/
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 本地工具、调试数据库和存档
+.claude/
+.codex/
+CLAUDE.local.md
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+*.sqlite*
+*.Civ6Save
